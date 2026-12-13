@@ -1,4 +1,3 @@
-# BLM101_25360859058_HaticeReyyanAkin
 # 4. Proje - Makine Döngüsü ve Akümülatör (Accumulator) CPU Simülatörü
 
 * **Öğrenci Adı Soyadı:** Hatice Reyyan AKIN
@@ -31,7 +30,7 @@ Kodumun amacı mini bir CPU simülasyonu yapmaktır. Bunun için öncelikle sim�
 ## Proje Mimarisi ve Algoritmik Mantık
 Proje modüler bir yapıda tasarlanmış olup aşağıdaki fonksiyonlardan oluşmaktadır:
 
-### 1. `komut_gecerli_mi(girilen_komut)`
+### 1. `komut_gecerli_mi(giris)`
 `def` ile komutların geçerli olup olmadığını kontrol eden bir fonksiyon yapısı kurdum. Burada `split()` ile kullanıcıdan gelen metni boşluktan böldüm ve parçalara ayırdım. İlk parçanın işlem kodunu, ikinci parçanın ise sayıyı belirttiğini tanımladım:
 * `if` bloğu ile `HALT` komutunun yanında sayı olmamasını sağladım ve bu komut için liste uzunluğunun `1` olması gerektiğini belirttim.
 * Diğer komutlar için liste uzunluğunun `2` olmasını; ilk parçanın geçerli bir işlem, ikinci parçanın ise sayı olmasını şart koştum.
