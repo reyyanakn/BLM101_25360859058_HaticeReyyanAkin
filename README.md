@@ -13,7 +13,7 @@ Kodumun amacı mini bir CPU simülasyonu yapmaktır. Bunun için öncelikle sim�
 ---
 
 ## Kurulum ve Çalıştırma
-* **Gereksinimler:** Bilgisayarınızda **Python 3.x** kurulu olmalıdır (Harici bir kütüphane kurulumu gerekmez).
+* **Gereksinimler:** Bilgisayarınızda en az  **Python 3.6** kurulu olmalıdır (Harici bir kütüphane kurulumu gerekmez).
 * **Çalıştırma Adımları:**
   1. Repoyu bilgisayarınıza indirin veya klonlayın:
      ```bash
