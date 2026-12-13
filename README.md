@@ -17,7 +17,7 @@ Kodumun amacı mini bir CPU simülasyonu yapmaktır. Bunun için öncelikle sim�
 * **Çalıştırma Adımları:**
   1. Repoyu bilgisayarınıza indirin veya klonlayın:
      ```bash
-     git clone [https://github.com/reyyanakn/BLM101_25360859058_HaticeReyyanAkin.git](https://github.com/reyyanakn/BLM101_25360859058_HaticeReyyanAkin.git)
+     git clone https://github.com/reyyanakn/BLM101_25360859058_HaticeReyyanAkin.git
      ```
   2. Terminal veya komut istemcisinde projenin ana dizinine girip `src` klasörü altındaki Python dosyasını çalıştırın:
      ```bash
